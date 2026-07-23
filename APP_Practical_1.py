@@ -68,11 +68,11 @@ print()
 
 library.book_borrow(patron1, book1)
 library.book_borrow(patron2, book2)
-library.book_borrow(patron2, book1) # Should fail, Rahul has it
+library.book_borrow(patron2, book1) 
 print()
 
 library.book_return(patron1, book1)
-library.book_borrow(patron2, book1) # Should succeed now
+library.book_borrow(patron2, book1) 
 print()
 
 print("-------- Final Status --------")
