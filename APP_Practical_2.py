@@ -130,7 +130,7 @@ while True:
     print("Choose 2 for Adding a Report")
     for i in reports:
         count = 1
-        print(f"Choose {count+2} for Adding contant in report {count}")
+        print(f"Choose {count+2} for Adding contant in Report {count}")
         count += 1
     
 
